@@ -1,1 +1,2 @@
-![](assets/Deltaline Logo Release V3 (512 Resize).svg)
+Deltaline
+
